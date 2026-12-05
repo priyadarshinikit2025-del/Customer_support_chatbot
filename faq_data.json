@@ -1,0 +1,110 @@
+{
+  "college_name": "CampusAssist Demo Institute of Technology",
+  "demo_notice": "SAMPLE DEMONSTRATION DATA ONLY: Replace all placeholder details below with your college's official, verified information before real-world use.",
+  "college_overview": {
+    "about": "CampusAssist Demo Institute of Technology is a sample undergraduate and postgraduate engineering institution created to demonstrate CampusAssist AI.",
+    "working_hours": "Monday to Friday: 9:00 AM - 4:30 PM | Saturday: 9:00 AM - 1:00 PM | Closed on Sundays and public holidays (Demo Schedule)",
+    "contact_email": "info@demo-college.edu (Sample Email)",
+    "admissions_email": "admissions@demo-college.edu (Sample Email)",
+    "contact_phone": "+91-000-000-0000 (Sample Placeholder)",
+    "campus_address": "123 Knowledge Park Road, Demo City - 600000 (Sample Address)"
+  },
+  "faqs": [
+    {
+      "id": 1,
+      "category": "Courses & Departments",
+      "question": "What courses are available?",
+      "answer": "[Demo Data] Our college offers undergraduate (B.Tech in Information Technology, Computer Science and Engineering, Electronics and Communication Engineering, and Mechanical Engineering) and postgraduate (M.Tech and MBA) programs. Please refer to the College Information section or contact the admissions office for the verified course list."
+    },
+    {
+      "id": 2,
+      "category": "Admissions",
+      "question": "How can I apply for admission?",
+      "answer": "[Demo Data] You can apply through the college admission portal by submitting the online application form, academic mark sheets, transfer certificate, and identity proof, or by visiting the campus admissions office. Please contact the admissions office for the latest verified application procedure and deadlines."
+    },
+    {
+      "id": 3,
+      "category": "Admissions",
+      "question": "What is the eligibility criteria for B.Tech admission?",
+      "answer": "[Demo Data] Applicants must have passed 10+2 (Higher Secondary) with Physics, Chemistry, and Mathematics, and meet the minimum qualifying marks or entrance exam requirements set by the college and affiliating university. Contact the admissions desk for exact cutoff percentages."
+    },
+    {
+      "id": 4,
+      "category": "Fee Structure",
+      "question": "What is the fee structure for undergraduate courses?",
+      "answer": "[Demo Data] Tuition and other academic fees vary by department, quota, and hostel/transport choices. Semester fees are typically paid at the beginning of each academic term through the student portal or accounts office. Please contact the college accounts department for the official verified fee schedule."
+    },
+    {
+      "id": 5,
+      "category": "Scholarships",
+      "question": "What scholarship options are available?",
+      "answer": "[Demo Data] The college supports merit-based scholarships, need-based fee concessions, and government scholarship schemes for eligible students. Applicants usually need to submit income certificates, previous academic records, and scholarship forms within the announced window. Contact the scholarship cell for verified eligibility rules."
+    },
+    {
+      "id": 6,
+      "category": "Examinations",
+      "question": "How can I check examination schedules and results?",
+      "answer": "[Demo Data] Internal assessment dates and semester examination timetables are published on the college notice board and student portal at least two weeks before exams begin. Results are released online through the Examination Cell portal."
+    },
+    {
+      "id": 7,
+      "category": "Working Hours",
+      "question": "What are the college working hours?",
+      "answer": "[Demo Data] The college administrative office and regular academic sessions operate Monday to Friday from 9:00 AM to 4:30 PM, and on Saturdays from 9:00 AM to 1:00 PM. The campus remains closed on Sundays and government holidays."
+    },
+    {
+      "id": 8,
+      "category": "Library",
+      "question": "What library facilities are available for students?",
+      "answer": "[Demo Data] The central library offers textbooks, reference books, technical journals, digital e-resources, high-speed Wi-Fi, and a quiet reading hall. On working days, the library typically operates from 8:30 AM to 6:30 PM, and students can borrow books using their college ID card."
+    },
+    {
+      "id": 9,
+      "category": "Hostel",
+      "question": "Is hostel accommodation available?",
+      "answer": "[Demo Data] Separate hostel accommodation for boys and girls is available on campus with furnished rooms, dining mess facilities, Wi-Fi, and 24/7 security. Please contact the college administration or hostel warden office for verified seat availability and hostel fees."
+    },
+    {
+      "id": 10,
+      "category": "Transportation",
+      "question": "Does the college provide bus or transportation facilities?",
+      "answer": "[Demo Data] Yes, the college operates demo shuttle buses covering major city routes during morning arrival and evening departure hours. Students wishing to use college transport must register with the transport office at the start of the semester."
+    },
+    {
+      "id": 11,
+      "category": "Placements",
+      "question": "What placement and career support does the college offer?",
+      "answer": "[Demo Data] The Training and Placement Cell organizes aptitude training, coding workshops, mock interviews, resume reviews, and campus recruitment drives for final-year students, along with internship guidance for pre-final-year students."
+    },
+    {
+      "id": 12,
+      "category": "Campus Facilities",
+      "question": "What campus facilities are provided to students?",
+      "answer": "[Demo Data] Campus facilities include smart classrooms, modern computer and engineering laboratories, Wi-Fi connectivity, a central auditorium, a cafeteria, first-aid medical room, and indoor/outdoor sports grounds."
+    },
+    {
+      "id": 13,
+      "category": "Contact Information",
+      "question": "How can I contact the college administration?",
+      "answer": "[Demo Data] You can reach the college administration office during working hours at info@demo-college.edu or +91-000-000-0000 (sample placeholder contact), or visit the main administrative block at 123 Knowledge Park Road, Demo City."
+    },
+    {
+      "id": 14,
+      "category": "Student Services",
+      "question": "How do I get a bonafide certificate or student ID card replacement?",
+      "answer": "[Demo Data] Students can apply for a bonafide certificate or duplicate ID card by submitting a written request form at the Student Services counter in the administrative block along with their enrollment number."
+    },
+    {
+      "id": 15,
+      "category": "Campus Facilities",
+      "question": "Is Wi-Fi available on campus?",
+      "answer": "[Demo Data] Yes, high-speed campus Wi-Fi is available in academic blocks, the central library, computer labs, and hostel areas. Students receive login credentials from the IT support desk after enrollment."
+    },
+    {
+      "id": 16,
+      "category": "Admissions",
+      "question": "Can parents visit the campus for an admission inquiry?",
+      "answer": "[Demo Data] Yes, parents and prospective students are welcome to visit the campus admissions office on working days between 9:30 AM and 4:00 PM for counseling and a guided campus tour."
+    }
+  ]
+}
